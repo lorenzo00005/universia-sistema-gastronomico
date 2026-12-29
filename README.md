@@ -26,7 +26,7 @@ Floor and tables · waiter ordering · kitchen/bar tickets by station · stock w
 - Taxes and ARCA invoicing: weeks 5–6.
 
 ## Screenshots
-Example screens of the Phase 1 setup on Odoo 17 Community, with demo data (UI in Spanish, es_AR).
+Example screens of the Phase 1 setup on Odoo 17 Community, with demo data (UI in Spanish, es_AR) and the white and violet `universia_theme` module (`infra/addons/`). To use it, install **Universia Theme** from Apps after updating the apps list.
 
 ### Floor plan
 ![Floor plan with open tables](docs/screenshots/01-floor-plan.png)
@@ -61,6 +61,7 @@ infra/
   docker-compose.yml
   .env.example
   config/odoo.conf
+  addons/universia_theme/                      # White and violet theme (backend + POS)
   scripts/backup_prod.ps1
 ```
 

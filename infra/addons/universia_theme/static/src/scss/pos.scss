@@ -1,0 +1,40 @@
+.pos, .pos .pos-content, .pos .screen { background: #fff !important; }
+.pos .pos-topheader { background: #fff; border-bottom: 2px solid #EDE9FE; }
+.pos .btn, .pos .button { border-radius: 10px !important; }
+.pos .floor-selector {
+    background: #F5F3FF !important;
+    gap: 8px;
+    padding: 8px;
+}
+.pos .floor-map { background: #FBFAFF !important; }
+.pos .floor-map .table {
+    border: 2px solid #C4B5FD !important;
+    border-radius: 18px !important;
+    background: #fff !important;
+    color: #5B21B6 !important;
+    box-shadow: 0 6px 18px rgba(109, 40, 217, .12) !important;
+    // Occupied tables carry an inline color background set by Odoo.
+    &[style*="color: white"] {
+        background: linear-gradient(135deg, #8B5CF6, #5B21B6) !important;
+        border-color: #5B21B6 !important;
+        color: #fff !important;
+    }
+    &[style*="border-radius: 1000px"] { border-radius: 50% !important; }
+}
+.pos .floor-map .table-seats { background: rgba(109, 40, 217, .14) !important; color: inherit !important; border-radius: 999px !important; }
+.pos article.product {
+    border: 1px solid #DDD6FE !important;
+    border-radius: 14px !important;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(109, 40, 217, .08);
+}
+.pos .price-tag, .pos .product-price { color: #6D28D9 !important; }
+.pos .orderline.selected { background: #EDE9FE !important; }
+.pos .orderline { border-left-color: #7C3AED !important; }
+.pos .payment-screen .total { color: #6D28D9 !important; }
+.pos .rightpane, .pos .product-list, .pos .product-list-container,
+.pos .payment-screen .main-content, .pos .payment-screen .left-content,
+.pos .payment-screen .center-content, .pos .payment-screen .right-content { background: #fff !important; }
+.pos .product-list { padding: 8px; gap: 8px; }
+.pos .orderline, .pos .orderline .text-success, .pos .orderline.text-success { color: #3B0764 !important; }
+.pos .orderline.has-change, .pos .orderline { border-color: #7C3AED !important; }

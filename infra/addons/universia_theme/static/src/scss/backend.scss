@@ -1,0 +1,16 @@
+.o_web_client { background: #fff; }
+.o_main_navbar {
+    background: #fff !important;
+    border-bottom: 2px solid #EDE9FE !important;
+    .o_menu_brand, .o_nav_entry, .dropdown-toggle, .o_menu_toggle, .o-dropdown--narrow, i {
+        color: #5B21B6 !important;
+    }
+    .badge { color: #fff !important; }
+}
+.o_control_panel { background: #fff !important; }
+.o_list_table thead th { background: #F5F3FF !important; color: #4C1D95; }
+.o_form_sheet, .o_kanban_record { border-radius: 12px !important; border-color: #EDE9FE !important; }
+.btn { border-radius: 8px; }
+.o_main_navbar .o_menu_sections {
+    .o_nav_entry, .dropdown-toggle, button, a { background: transparent !important; color: #5B21B6 !important; }
+}
