@@ -25,6 +25,30 @@ Floor and tables · waiter ordering · kitchen/bar tickets by station · stock w
 - eWallet: 25 % bonus on every top-up (`loyalty.rule` id=2, 1.25), balance never expires.
 - Taxes and ARCA invoicing: weeks 5–6.
 
+## Screenshots
+Example screens of the Phase 1 setup on Odoo 17 Community, with demo data (UI in Spanish, es_AR).
+
+### Floor plan
+![Floor plan with open tables](docs/screenshots/01-floor-plan.png)
+
+### Table order
+![Order for table T2](docs/screenshots/02-table-order.png)
+
+### Payment
+![Payment screen](docs/screenshots/03-payment.png)
+
+### Recipe (kit bill of materials)
+![Latte recipe](docs/screenshots/04-recipe-bom.png)
+
+### Minimum stock rules
+![Reordering rules](docs/screenshots/05-stock-reorder-rules.png)
+
+### Purchase order
+![Purchase order](docs/screenshots/06-purchase-order.png)
+
+### Employees
+![Employees](docs/screenshots/07-employees.png)
+
 ## Repository layout
 ```
 README.md
@@ -32,6 +56,7 @@ docs/
   phase1-infrastructure-and-configuration.md   # Phase 1 summary (SOPs, tests, permissions, audit design)
   nfc-green-mug.md                             # eWallet + Odoo POS integration (50-card pilot)
   nfc-business.md                              # B2B NFC card business and clients
+  screenshots/                                 # Example screens (demo data)
 infra/
   docker-compose.yml
   .env.example
